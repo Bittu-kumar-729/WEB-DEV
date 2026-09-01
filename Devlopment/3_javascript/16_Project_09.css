@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: white;
+}
+
+
+h1{
+    margin-top: 30px;
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+
+form{
+    margin: 20px;
+}
+
+
+input{
+    width: 300px;
+    height: 35px;
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #2c2c3a;
+    color: white;
+}
+
+/* Glow effect */
+input:focus{
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+
+button{
+    height: 40px;
+    padding: 5px 12px;
+    font-size: 15px;
+    margin-left: 5px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: white;
+}
+
+
+form button{   /*  Selects: All buttons inside <form> */
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+/* Done button */
+.task button:nth-child(2){    /*The 2nd child inside .task that is a button */
+    background: linear-gradient(45deg, #0ba35d, #60efff);
+   
+}
+
+/* Delete button */
+.task button:nth-child(3){
+    background: linear-gradient(45deg, #b23451, #ff4b2b);
+    height: 27;
+}
+
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Task container */
+#allTask{
+    width: 400px;
+}
+
+
+/* Task card */
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 8, 8, 0.5);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 4px solid #00f7ff;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Completed task */
+.completed{
+    text-decoration: line-through;
+    color: #aaa;
+    transition: all 0.3s ease;
+}
+
+
+@keyframes fadeIn {
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    from{
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to{
+        opacity: 0;
+        transform: translateX(100px);
+    }
+}
+
+.delete-animation{
+    animation: fadeOut 0.3s forwards;
+}

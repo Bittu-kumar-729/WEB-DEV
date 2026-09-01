@@ -1,0 +1,28 @@
+
+
+body{
+    background-color: black;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;   /* full screen height */
+}
+
+#container{
+    height: 250px;
+    width: 350px;
+    background-color:white !important;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#circle{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: red;
+}

@@ -1,0 +1,29 @@
+
+h1{
+    background-color: blue;
+}
+h2{
+    background-color: rgb(31, 60, 60);
+    position: relative;
+    left: 50px;
+}
+h3{
+    background-color: antiquewhite;
+    position: flex;
+    top: 0%;
+    left: 50px;
+}
+
+h4{
+    background-color: blueviolet;
+    position: sticky;
+    /* position: fixed; */
+    top: 0%;
+}
+
+p{
+    background-color: rgb(220, 220, 11);
+    position: absolute;
+    top: 50;
+    left: 50px;
+}

@@ -1,0 +1,29 @@
+html,body{
+    width:100% ;
+    display: inline;
+}
+h1{
+    width: 60%;
+    height: 30%;
+    margin: 0%;
+    color: brown;
+    background-color: blue;
+    text-align: center;
+}
+
+p{   
+    color: rgb(246, 129, 12);
+    background-color: rgba(145, 13, 13, 0.744);
+}
+#Box1{
+    margin: 0%;
+    width: 50%;
+    height: 50%;
+    background-color: aqua;
+    color: blueviolet;
+ }
+ #Box2{
+    width: 50%;
+    background-color: goldenrod;
+    color: rgb(38, 7, 177);
+ }

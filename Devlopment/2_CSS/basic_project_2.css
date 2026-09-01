@@ -1,0 +1,54 @@
+
+body{
+    background-color: black;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;   /* full screen height */
+}
+
+#rectangle{
+    background-color: rgb(208, 228, 63);
+    height: 250px;
+    width: 400px;
+    display: flex;
+    position: relative;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+
+
+#Box1 {
+    background-color: rgb(16, 23, 213);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+
+#Box3{
+    background-color: rgb(15, 84, 221);
+    height: 100px;
+    width: 170px;
+    position: absolute;
+    bottom: 0px;
+}
+
+#Box2{
+    background-color: rgb(65, 16, 240);
+    height: 100px;
+    width: 180px;
+    position: absolute;
+    right: 0px;
+}
+
+#Box4{
+    background-color: rgb(11, 37, 236);
+    height: 100px;
+    width: 180px;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+}

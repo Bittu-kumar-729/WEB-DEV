@@ -1,0 +1,49 @@
+.body{
+    background-color: black;
+}
+
+.Box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+}
+
+.container{
+    background-color: aqua;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    /* justify-content:space-evenly; */
+    align-items: center;
+    flex-wrap: wrap;
+    /*
+
+    justify-content: space-around;
+    justify-content: left;
+    justify-content: right;
+    
+    */
+    
+
+    /*
+    ----- it display all boxes in column wise otherwise bydefault it print in row wise
+   
+    flex-direction: column;
+    
+    */
+}
+
+.first{
+    background-color: blue;
+    /* flex-grow: 1; */
+}
+.second{
+    background-color: blueviolet;
+    /* flex-grow: 3; */
+}
+.third{
+    background-color: bisque;
+}
+.fourth{
+    background-color: brown;
+}

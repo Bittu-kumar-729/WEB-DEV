@@ -1,0 +1,30 @@
+html,body{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+div{
+    text-align: center;
+    align-items: center;  
+    justify-content: center;
+    display: flex;
+
+
+}
+#Box1{
+    align-items: center;
+    margin: 0%;
+    width: 50%;
+    height: 30%;
+    background-color: aqua;
+    color: blueviolet;
+    text-align: center;
+ }
+ #Box2{
+    width: 50%;
+    height: 30%;
+    background-color: rgb(238, 10, 234);
+    color: rgb(38, 7, 177);
+ }

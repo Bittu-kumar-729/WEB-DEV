@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    padding: 30px;
+    position: relative;
+}
+
+.box{
+    height: 50px;
+    width: 80px;
+    background-color: aqua;
+    animation-name: moving;
+    animation-duration: 3s;
+    position: absolute;
+    /* animation-iteration-count: infinite; */
+}
+
+@keyframes moving{
+    from{
+        background-color: aqua;
+        top: 30px;
+        left: 10px;
+
+    }
+    to{
+        background-color: rgb(208, 7, 211);
+        top: 30px;
+        left: 600px;
+    }
+}

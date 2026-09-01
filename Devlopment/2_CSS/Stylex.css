@@ -1,0 +1,59 @@
+/* 
+*{
+    margin :0%;
+    padding : 0%;
+} */
+
+
+
+h1{
+    background-color: rgb(20, 107, 182);
+    height: 200px;
+    width: 300px;
+
+    /* border-width: 10px;
+    border-style: solid;
+    border-color: rgb(246, 97, 228) ; */
+
+    border: 10px solid rgb(218, 47, 110);
+    text-decoration: dotted;
+    /* margin: 25px;
+    padding: 10px; */
+
+    /* margin-top: 20px; */
+
+    margin: 30 20 10 10;
+
+    /* 
+    display: inline;
+     */
+
+
+}
+
+h3{
+    background-color: rgb(218, 169, 22);
+    border: 3px solid blue;
+}
+
+p{
+    background-color: rgb(41, 143, 56);
+    padding: 20px;
+    margin: 10px;
+}
+
+/* 
+----------------inline css--------- 
+*/
+
+span{
+    background-color: blueviolet;  
+    margin: 10px;
+    padding: 10px;
+
+    /*
+     display: block; 
+     */
+
+     
+}

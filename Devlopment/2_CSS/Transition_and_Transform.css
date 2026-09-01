@@ -1,0 +1,55 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    perspective: 800px;
+
+}
+
+.box{
+    height: 50px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: orange;
+
+    /* transition-property: background-color;
+    transition-property: width; */
+
+    transition-property: all;
+
+    transition-duration: 1s;
+
+    transition-timing-function: linear;
+
+    /* transition-timing-function:ease-in; */
+
+    /* transform: translate(200px,300px); */
+
+    /* transform: rotate(20deg); */
+
+    transform: skew(30deg);
+
+}
+
+.box:hover{
+/* background-color: rgb(172, 11, 216);
+width: 190px; */
+
+transform: scale(1.5);
+
+/* transform: translatey(100px); */
+transform: rotate(20deg);
+
+/* transform: translatez(200px); */
+
+}
+

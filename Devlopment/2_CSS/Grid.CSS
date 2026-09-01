@@ -1,0 +1,42 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    height: 100vh;
+    width: 100%;
+
+}
+
+.container{
+    height: 300px;
+    width: 300px;
+    display: grid;
+
+    /* grid-template-columns: 200px 200px;
+    grid-template-rows: 200px 200px; */
+
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    background-color: blueviolet;
+    font-size: 20px;
+    gap: 10px;
+    padding: 10px;
+}
+
+.first{
+    background-color: blue;
+}
+
+.second{
+    background-color: rgb(15, 235, 70);
+}
+.third{
+    background-color: brown;
+}
+.fourth{
+    background-color: chocolate;
+}

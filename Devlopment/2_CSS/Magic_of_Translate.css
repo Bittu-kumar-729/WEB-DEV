@@ -1,0 +1,50 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+    background-color: orange;
+
+    /* transform: translate(-50%,-50%); */
+
+    animation: moving;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    border-radius: 30%;
+
+}
+
+/* @keyframes moving{
+    from{
+        transform: rotate(0deg);
+
+    }
+    to{
+        transform: rotate(360deg);
+    }
+} */
+
+@keyframes moving{
+    from{
+        transform: rotate(0deg) translateX(200px) rotate(0deg);
+
+    }
+    to{
+        transform: rotate(360deg) translate(200px) rotate(-360deg);
+    }
+}
