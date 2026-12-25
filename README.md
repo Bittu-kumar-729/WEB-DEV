@@ -1,6 +1,6 @@
 # Web Development Journey
 
-A collection of hands-on HTML, CSS and JavaScript exercises and mini-projects by [Bittu Kumar](https://github.com/bittu629929). This repository documents my progress in frontend development, from web page fundamentals to interactive browser applications.
+A collection of hands-on HTML, CSS and JavaScript exercises and mini-projects by [Bittu Kumar](https://github.com/Bittu-kumar-729). This repository documents my progress in frontend development, from web page fundamentals to interactive browser applications.
 
 ## Learning areas
 
@@ -31,7 +31,7 @@ Other numbered JavaScript exercises are available in the JavaScript folder, incl
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/bittu629929/WEB-DEV.git
+   git clone https://github.com/Bittu-kumar-729/WEB-DEV.git
    cd WEB-DEV
    ```
 2. Open the project HTML file in a modern browser, or use the Live Server extension in VS Code.
